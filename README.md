@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Mohau! 👋
 
-<!--
-**MatencheMohau-dev/MatencheMohau-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | IT Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an IT student passionate about programming, technology and software development.
+
+### 🚀 Currently Learning
+- Python Programming
+- Git and GitHub
+- Problem Solving
+- Software Development
+
+### 🛠️ Technologies
+- Python
+- Git
+- GitHub
+- Visual Studio Code
+
+### 🎯 My Goals
+- Build practical programming projects.
+- Strengthen my software development skills.
+- Learn new programming languages and technologies.
+- Contribute to real-world software projects.
+- Prepare for software development internships.
+
+### 📂 My Projects
+Check out my repositories to see what I'm building and learning!
+
+### 📫 Connect With Me
+- GitHub: [Your GitHub Profile URL](https://github.com/MatencheMohau-dev)
+
+---
+
+*Always learning. Always building. Always improving.*
