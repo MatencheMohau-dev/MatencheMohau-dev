@@ -29,7 +29,7 @@ I'm an IT student passionate about programming, technology and software developm
 Check out my repositories to see what I'm building and learning!
 
 ### 📫 Connect With Me
-- GitHub: [Your GitHub Profile URL](https://github.com/MatencheMohau-dev)
+- GitHub: [My GitHub Profile URL](https://github.com/MatencheMohau-dev)
 
 ---
 
